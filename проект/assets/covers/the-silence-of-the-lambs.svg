@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900">
+  <rect width="600" height="900" fill="#151515"/>
+  <circle cx="300" cy="330" r="205" fill="#d9d0bd"/>
+  <path d="M300 125c-90 0-155 85-155 185 0 130 85 300 155 360 70-60 155-230 155-360 0-100-65-185-155-185z" fill="#6d1918"/>
+  <g fill="#efe7d4"><circle cx="250" cy="300" r="28"/><circle cx="350" cy="300" r="28"/><circle cx="300" cy="390" r="36"/></g>
+  <text x="300" y="750" fill="#d8c49b" font-family="Georgia, serif" font-size="76" font-weight="700" text-anchor="middle">THE SILENCE</text>
+  <text x="300" y="824" fill="#e8dfc8" font-family="Georgia, serif" font-size="58" font-weight="700" text-anchor="middle">OF THE LAMBS</text>
+</svg>

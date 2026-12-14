@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900">
+  <rect width="600" height="900" fill="#b7c7cf"/>
+  <rect x="42" y="70" width="516" height="620" rx="12" fill="#e8eef0"/>
+  <g fill="#7e9da9"><rect x="80" y="120" width="440" height="18"/><rect x="80" y="180" width="440" height="18"/><rect x="80" y="240" width="440" height="18"/></g>
+  <g fill="#4c6975"><rect x="82" y="420" width="130" height="180"/><rect x="235" y="420" width="130" height="180"/><rect x="388" y="420" width="130" height="180"/></g>
+  <rect x="0" y="690" width="600" height="210" fill="#6f8d99"/>
+  <text x="300" y="790" fill="#fff" font-family="Arial, sans-serif" font-size="110" font-weight="900" text-anchor="middle">THE OFFICE</text>
+</svg>

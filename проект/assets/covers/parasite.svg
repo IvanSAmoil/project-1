@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900">
+  <rect width="600" height="900" fill="#d9d1ba"/>
+  <rect x="55" y="70" width="490" height="550" rx="10" fill="#ede8d8"/>
+  <rect x="95" y="110" width="410" height="470" fill="#9ca59a"/>
+  <rect x="155" y="150" width="290" height="430" fill="#3e4a45"/>
+  <g fill="#dfe5d8"><rect x="178" y="220" width="90" height="150"/><rect x="332" y="220" width="90" height="150"/></g>
+  <path d="M300 430c55 0 95 38 95 95v55H205v-55c0-57 40-95 95-95z" fill="#1b2320"/>
+  <text x="300" y="790" fill="#202725" font-family="Arial, sans-serif" font-size="86" font-weight="900" letter-spacing="8" text-anchor="middle">PARASITE</text>
+</svg>

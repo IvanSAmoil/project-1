@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900">
+  <defs><linearGradient id="w" x2="0" y2="1"><stop stop-color="#4d6267"/><stop offset=".55" stop-color="#182225"/><stop offset="1" stop-color="#090d0e"/></linearGradient></defs>
+  <rect width="600" height="900" fill="url(#w)"/>
+  <path d="M300 70l95 185-95 80-95-80z" fill="#aebbb7" opacity=".8"/>
+  <path d="M300 335l150 245-150 160-150-160z" fill="#252f31"/>
+  <path d="M300 390l32 220-32 130-32-130z" fill="#c5a96d"/>
+  <text x="300" y="760" fill="#ece8dc" font-family="Georgia, serif" font-size="105" font-weight="700" text-anchor="middle">THE</text>
+  <text x="300" y="832" fill="#bca872" font-family="Georgia, serif" font-size="92" font-weight="700" text-anchor="middle">WITCHER</text>
+</svg>

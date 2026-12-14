@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900">
+  <defs><linearGradient id="b" x2="1" y2="1"><stop stop-color="#d7d9d2"/><stop offset=".52" stop-color="#6e7b7e"/><stop offset="1" stop-color="#20282b"/></linearGradient></defs>
+  <rect width="600" height="900" fill="url(#b)"/>
+  <g fill="none" stroke="#171d20" stroke-width="12" opacity=".72"><circle cx="300" cy="330" r="210"/><circle cx="300" cy="330" r="155"/><path d="M300 120v420M90 330h420"/></g>
+  <rect x="74" y="650" width="452" height="155" rx="8" fill="#171d20" opacity=".92"/>
+  <text x="300" y="735" fill="#f3f1e8" font-family="Georgia, serif" font-size="96" font-weight="700" text-anchor="middle">SHERLOCK</text>
+  <text x="300" y="780" fill="#d1c3a2" font-family="Arial, sans-serif" font-size="24" letter-spacing="8" text-anchor="middle">THE MIND OF LONDON</text>
+</svg>

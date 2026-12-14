@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900">
+  <defs><linearGradient id="b" x2="0" y2="1"><stop stop-color="#163d2d"/><stop offset="1" stop-color="#07130e"/></linearGradient></defs>
+  <rect width="600" height="900" fill="url(#b)"/>
+  <circle cx="300" cy="330" r="190" fill="none" stroke="#d3a32d" stroke-width="18" opacity=".8"/>
+  <path d="M90 760h420M150 690h300M210 620h180" stroke="#b8d0b9" stroke-width="10"/>
+  <text x="300" y="500" fill="#e7ede4" font-family="Arial, sans-serif" font-size="82" font-weight="900" text-anchor="middle">BREAKING</text>
+  <text x="300" y="590" fill="#d7aa39" font-family="Arial, sans-serif" font-size="112" font-weight="900" text-anchor="middle">BAD</text>
+</svg>
